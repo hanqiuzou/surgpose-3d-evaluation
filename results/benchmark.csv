@@ -1,0 +1,3 @@
+model,clips,frames_per_clip,n_eval,n_fail,epe_mm,failure_pct,acc_10mm_pct
+LiteTracker,280,50,137519,8981,16.16,6.53,59.48
+Track-On,280,50,137519,9354,16.70,6.80,57.33
