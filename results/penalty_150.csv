@@ -1,0 +1,4 @@
+model,visible_cm,penalty10_cm,penalty25_cm,penalty50_cm
+LiteTracker,0.72,2.21,4.62,8.63
+Track-On,1.18,1.92,3.18,5.27
+CoTracker3,1.04,3.27,7.01,13.24
